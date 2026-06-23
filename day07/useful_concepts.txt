@@ -1,0 +1,28 @@
+there are some useful concepts 
+
+
+BASENAME
+first is base name command it give the file name when we give the complete path.
+(strip the directory name and give only the file path)
+
+DIRNAME
+it strips the filename and only give the directory name
+
+REALPATH
+It gives the real path of  file and aso works with random keyword and do it searching in providing the path of that
+
+===================================================================================
+
+CHECK IF THE FILE OR DIRECTORY EXISTS
+
+if our script running depends upon a file
+
+=================================================================================
+
+there are some debugging commands
+set -x :
+it check the flow how a script is running step bt step we have to use it atthe point where  from we wanted to check the script
+
+set -e
+
+if 2we want to exit from the script if the any command fails we use this
